@@ -43,6 +43,7 @@ A curated list of community projects for Lenovo ThinkPad laptops inspired by [aw
 - [dockd](https://github.com/libthinkpad/dockd) - Lightweight daemon that switches display and I/O profiles automatically when docking and undocking on Linux.
 - [ThinkpadAssistant](https://github.com/MSzturc/ThinkpadAssistant) - macOS companion that restores Fn shortcuts, wireless toggles, and keyboard backlight control on Hackintosh builds.
 - [thinkmorse-rust](https://github.com/theritvars/thinkmorse-rust) - Rust rewrite of the lid LED Morse flasher for playful EC-driven notifications.
+- [ThinkPad-Maintenance-Utilities-Kit](https://github.com/poohpiggy/ThinkPad-Maintenance-Utilities-Kit) - Windows tools and EFI analysis notes for restoring MTM, serial number, board barcode, and UUID after a motherboard replacement.
 
 ## Hardware Mods
 - [thinkpad-ec](https://github.com/hamishcoleman/thinkpad-ec) - Unofficial BIOS/EC patches.
